@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy | Legacy Guard, Inc.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0B1B3A; --navy-mid: #162B56; --navy-light: #1E3A6E;
+    --gold: #C8922A; --gold-light: #E8B94A; --gold-pale: #F5DFA0;
+    --cream: #FAF6EE; --white: #FFFFFF; --text: #1A2540;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'DM Sans', sans-serif; background: var(--cream); color: var(--text); }
+
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 18px 48px;
+    background: rgba(11,27,58,0.97); backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(200,146,42,0.3);
+  }
+  .nav-logo { font-family: 'Bebas Neue', sans-serif; font-size: 1.6rem; letter-spacing: 0.12em; color: var(--gold-light); text-decoration: none; }
+  .nav-logo span { color: var(--white); }
+  .nav-back { font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.55); text-decoration: none; transition: color 0.2s; display: flex; align-items: center; gap: 6px; }
+  .nav-back:hover { color: var(--gold-light); }
+
+  /* HERO */
+  .pp-hero {
+    background: var(--navy);
+    padding: 80px 48px 64px;
+    position: relative; overflow: hidden;
+  }
+  .pp-hero::before {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(ellipse 60% 80% at 80% 50%, rgba(30,58,110,0.6), transparent 70%);
+  }
+  .pp-hero-inner { max-width: 900px; margin: 0 auto; position: relative; z-index: 2; }
+  .pp-label { font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); font-weight: 600; margin-bottom: 16px; display: flex; align-items: center; gap: 12px; }
+  .pp-label::before { content: ''; width: 32px; height: 1px; background: var(--gold); }
+  .pp-hero h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 300; color: var(--white); line-height: 1.1; margin-bottom: 16px; }
+  .pp-hero h1 em { font-style: italic; color: var(--gold-light); }
+  .pp-hero p { font-size: 0.92rem; color: rgba(255,255,255,0.5); line-height: 1.7; max-width: 600px; }
+  .pp-meta { display: flex; gap: 32px; margin-top: 32px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.07); flex-wrap: wrap; }
+  .pp-meta-item { font-size: 0.78rem; color: rgba(255,255,255,0.35); }
+  .pp-meta-item strong { color: var(--gold); display: block; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 2px; }
+
+  .gold-bar { height: 3px; background: linear-gradient(90deg, var(--navy), var(--gold), var(--gold-light), var(--gold), var(--navy)); }
+
+  /* CONTENT */
+  .pp-layout { display: grid; grid-template-columns: 260px 1fr; gap: 56px; max-width: 1100px; margin: 0 auto; padding: 64px 48px; align-items: start; }
+
+  /* TOC Sidebar */
+  .pp-toc { position: sticky; top: 80px; }
+  .pp-toc h3 { font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); font-weight: 600; margin-bottom: 16px; }
+  .pp-toc a { display: block; font-size: 0.84rem; color: #6B7280; text-decoration: none; padding: 8px 0; border-bottom: 1px solid rgba(11,27,58,0.06); transition: color 0.2s; line-height: 1.4; }
+  .pp-toc a:hover { color: var(--navy); }
+  .pp-toc a.active { color: var(--gold); font-weight: 600; }
+  .pp-toc-contact { margin-top: 24px; background: var(--navy); border-radius: 4px; padding: 20px; }
+  .pp-toc-contact p { font-size: 0.8rem; color: rgba(255,255,255,0.55); line-height: 1.65; }
+  .pp-toc-contact a { color: var(--gold-light) !important; border: none !important; font-weight: 600; padding: 0 !important; }
+
+  /* Article */
+  .pp-article { max-width: 700px; }
+  .pp-section { margin-bottom: 56px; }
+  .pp-section:last-child { margin-bottom: 0; }
+  .pp-section h2 { font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; font-weight: 600; color: var(--navy); margin-bottom: 16px; padding-bottom: 12px; border-bottom: 2px solid var(--gold); display: inline-block; }
+  .pp-section h3 { font-size: 1rem; font-weight: 600; color: var(--navy); margin: 24px 0 10px; }
+  .pp-section p { font-size: 0.92rem; color: #4A5568; line-height: 1.8; margin-bottom: 14px; }
+  .pp-section p:last-child { margin-bottom: 0; }
+  .pp-section ul { margin: 10px 0 14px 0; padding-left: 0; list-style: none; }
+  .pp-section ul li { font-size: 0.92rem; color: #4A5568; line-height: 1.75; padding: 6px 0 6px 24px; position: relative; border-bottom: 1px solid rgba(11,27,58,0.05); }
+  .pp-section ul li::before { content: '→'; color: var(--gold); position: absolute; left: 0; font-weight: 700; }
+  .pp-section ul li:last-child { border-bottom: none; }
+  .pp-section a { color: var(--gold); text-decoration: none; font-weight: 600; }
+  .pp-section a:hover { text-decoration: underline; }
+
+  .info-box { background: var(--white); border: 1px solid rgba(11,27,58,0.08); border-left: 3px solid var(--gold); border-radius: 0 4px 4px 0; padding: 20px 24px; margin: 20px 0; }
+  .info-box p { font-size: 0.88rem; color: #4A5568; line-height: 1.7; margin: 0; }
+
+  .contact-block { background: var(--navy); border-radius: 4px; padding: 32px; color: white; margin-top: 20px; }
+  .contact-block h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; color: var(--white); margin-bottom: 12px; }
+  .contact-block p { color: rgba(255,255,255,0.55); font-size: 0.9rem; line-height: 1.7; margin-bottom: 6px; }
+  .contact-block a { color: var(--gold-light); font-weight: 600; text-decoration: none; }
+
+  /* Footer */
+  footer { background: var(--navy); border-top: 1px solid rgba(200,146,42,0.2); padding: 40px 48px; text-align: center; }
+  .footer-logo { font-family: 'Bebas Neue', sans-serif; font-size: 1.8rem; color: var(--gold-light); letter-spacing: 0.12em; margin-bottom: 10px; }
+  .footer-logo span { color: var(--white); }
+  .footer-copy { font-size: 0.76rem; color: rgba(255,255,255,0.25); line-height: 1.7; }
+  .footer-links { display: flex; justify-content: center; gap: 24px; margin: 16px 0; flex-wrap: wrap; }
+  .footer-links a { font-size: 0.8rem; color: rgba(255,255,255,0.4); text-decoration: none; transition: color 0.2s; }
+  .footer-links a:hover { color: var(--gold-light); }
+
+  @media (max-width: 860px) {
+    nav { padding: 14px 24px; }
+    .pp-hero { padding: 64px 24px 48px; }
+    .pp-layout { grid-template-columns: 1fr; padding: 48px 24px; gap: 40px; }
+    .pp-toc { position: static; }
+    footer { padding: 40px 24px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">Legacy<span>Guard</span></a>
+  <a href="index.html" class="nav-back">← Back to Agent Opportunity</a>
+</nav>
+
+<div class="pp-hero">
+  <div class="pp-hero-inner">
+    <div class="pp-label">Legal</div>
+    <h1>Privacy <em>Policy</em></h1>
+    <p>Legacy Guard, Inc. dba QuoteIt.insure is committed to protecting your privacy and handling your personal information with transparency and care. This policy explains how we collect, use, and protect your data.</p>
+    <div class="pp-meta">
+      <div class="pp-meta-item"><strong>Effective Date</strong>January 1, 2025</div>
+      <div class="pp-meta-item"><strong>Last Updated</strong>March 2025</div>
+      <div class="pp-meta-item"><strong>Entity</strong>Legacy Guard, Inc. dba QuoteIt.insure</div>
+      <div class="pp-meta-item"><strong>NPN</strong>87604</div>
+    </div>
+  </div>
+</div>
+
+<div class="gold-bar"></div>
+
+<div class="pp-layout">
+
+  <!-- SIDEBAR TOC -->
+  <nav class="pp-toc" aria-label="Table of Contents">
+    <h3>Contents</h3>
+    <a href="#section-1">1. Who We Are</a>
+    <a href="#section-2">2. Information We Collect</a>
+    <a href="#section-3">3. How We Use Your Information</a>
+    <a href="#section-4">4. Information Sharing</a>
+    <a href="#section-5">5. Wearable & Health Device Data</a>
+    <a href="#section-6">6. Cookies & Tracking</a>
+    <a href="#section-7">7. Data Security</a>
+    <a href="#section-8">8. Data Retention</a>
+    <a href="#section-9">9. Your Rights & Choices</a>
+    <a href="#section-10">10. Children's Privacy</a>
+    <a href="#section-11">11. Third-Party Links</a>
+    <a href="#section-12">12. SMS & Text Messaging</a>
+    <a href="#section-13">13. California Residents</a>
+    <a href="#section-14">14. Changes to This Policy</a>
+    <a href="#section-15">15. Contact Us</a>
+
+    <div class="pp-toc-contact">
+      <p>Questions about your privacy? <a href="mailto:privacy@legacyguard.insure">privacy@legacyguard.insure</a><br><br>Or call us at (601) 706-3907.</p>
+    </div>
+  </nav>
+
+  <!-- ARTICLE -->
+  <article class="pp-article">
+
+    <div class="pp-section" id="section-1">
+      <h2>1. Who We Are</h2>
+      <p>Legacy Guard, Inc. ("Legacy Guard," "we," "us," or "our") is a licensed independent insurance agency operating as QuoteIt.insure, iAgentIQ, and related properties. We are licensed in 34 states (NPN: 87604) and headquartered in Madison, Mississippi.</p>
+      <p>This Privacy Policy applies to all websites, web applications, and services operated by Legacy Guard, including but not limited to:</p>
+      <ul>
+        <li>legacyguard.insure — Agent recruiting and onboarding portal</li>
+        <li>quoteit.insure — Consumer insurance quoting and information portal</li>
+        <li>iagentiq.com — Agent platform and CRM portal</li>
+        <li>quoteitengine.com — Insurance quoting engine</li>
+        <li>my.legacyguard.insure — Legacy Wishes™ policyholder portal</li>
+        <li>vitalcommandiq.com — Personal health intelligence dashboard</li>
+      </ul>
+    </div>
+
+    <div class="pp-section" id="section-2">
+      <h2>2. Information We Collect</h2>
+      <h3>Information You Provide Directly</h3>
+      <p>When you interact with our websites, apply to become an agent, request a quote, or create an account, we may collect:</p>
+      <ul>
+        <li>Full name, date of birth, and contact information (email, phone, address)</li>
+        <li>National Producer Number (NPN) and state insurance license information</li>
+        <li>Social Security Number (for carrier contracting purposes only)</li>
+        <li>Health-related information provided for insurance quoting purposes</li>
+        <li>Financial information necessary for policy underwriting</li>
+        <li>Beneficiary information provided during the application process</li>
+        <li>Final wishes and estate planning information entered into Legacy Wishes™</li>
+        <li>Payment information for lead purchases or platform subscriptions</li>
+      </ul>
+
+      <h3>Information Collected Automatically</h3>
+      <p>When you visit our websites or use our applications, we automatically collect:</p>
+      <ul>
+        <li>IP address, browser type, device type, and operating system</li>
+        <li>Pages visited, time on site, and referring URLs</li>
+        <li>Session data and interaction logs within our agent platforms</li>
+        <li>SMS and communication activity logs within our CRM system</li>
+      </ul>
+
+      <h3>Information from Third Parties</h3>
+      <p>We may receive information about you from:</p>
+      <ul>
+        <li>Insurance carriers during the underwriting and contracting process</li>
+        <li>SuranceBay / SureLC for agent contracting and appointment verification</li>
+        <li>Lead vendors providing consumer-expressed interest data</li>
+        <li>GoHighLevel (GHL) CRM platform for lead and contact management</li>
+        <li>Wearable health device platforms (see Section 5 below)</li>
+      </ul>
+    </div>
+
+    <div class="pp-section" id="section-3">
+      <h2>3. How We Use Your Information</h2>
+      <p>We use the information we collect to:</p>
+      <ul>
+        <li>Process insurance applications and facilitate carrier contracting</li>
+        <li>Provide insurance quotes and product information</li>
+        <li>Onboard and support licensed insurance agents</li>
+        <li>Operate the iAgentIQ platform, CRM, and QuoteIt Engine</li>
+        <li>Send appointment reminders, policy follow-ups, and transactional communications</li>
+        <li>Deliver marketing communications where you have provided consent</li>
+        <li>Process lead purchases and platform subscription payments</li>
+        <li>Fulfill legal and regulatory obligations as a licensed insurance agency</li>
+        <li>Improve our services, platforms, and user experience</li>
+        <li>Detect and prevent fraud, unauthorized access, and security threats</li>
+        <li>Support the VitalCommand IQ health intelligence dashboard where authorized</li>
+      </ul>
+      <div class="info-box">
+        <p><strong>Important:</strong> Insurance-related information you provide — including health and financial data — is used solely for the purpose of providing insurance quotes, facilitating applications, and complying with carrier underwriting requirements. This information is not sold to third-party marketers.</p>
+      </div>
+    </div>
+
+    <div class="pp-section" id="section-4">
+      <h2>4. Information Sharing</h2>
+      <p>We do not sell your personal information to third parties. We may share your information in the following circumstances:</p>
+      <h3>Insurance Carriers & Partners</h3>
+      <p>To process insurance applications and complete underwriting, we share necessary information with our carrier partners, including Americo, Foresters, American Amicable, Royal Neighbors, Mutual of Omaha, Aflac, CICA, Corebridge, and Gerber Life.</p>
+      <h3>Service Providers</h3>
+      <p>We work with third-party service providers who assist in operating our platforms and services:</p>
+      <ul>
+        <li>GoHighLevel — CRM and communication platform</li>
+        <li>Supabase — Database and authentication services</li>
+        <li>Railway — Application hosting and API proxy services</li>
+        <li>Netlify / Cloudflare — Website hosting and delivery</li>
+        <li>SuranceBay / SureLC — Agent contracting and licensing verification</li>
+        <li>Anthropic — AI-powered document processing features</li>
+        <li>Google Cloud Vision — OCR document scanning</li>
+        <li>Compulife — Insurance quote data services</li>
+      </ul>
+      <h3>Legal Requirements</h3>
+      <p>We may disclose your information when required by law, regulation, or legal process, including to state insurance departments, the National Insurance Producer Registry (NIPR), or law enforcement authorities.</p>
+      <h3>Business Transfers</h3>
+      <p>In the event of a merger, acquisition, or sale of Legacy Guard assets, your information may be transferred as part of that transaction. You will be notified via email or prominent notice on our website prior to any such transfer.</p>
+    </div>
+
+    <div class="pp-section" id="section-5">
+      <h2>5. Wearable & Health Device Data</h2>
+      <p>Legacy Guard operates VitalCommand IQ (vitalcommandiq.com), a personal health intelligence dashboard that integrates with consumer wearable health devices. This section specifically governs how we handle data from these integrations.</p>
+
+      <h3>Devices and Platforms We Integrate With</h3>
+      <ul>
+        <li>WHOOP — Activity, recovery, sleep, and cardiovascular data</li>
+        <li>Withings — Body composition, heart health, and activity data</li>
+        <li>Garmin — Activity, GPS, sleep, and heart rate data (pending developer approval)</li>
+      </ul>
+
+      <h3>What Wearable Data We Collect</h3>
+      <p>With your explicit authorization through each platform's OAuth process, we may collect:</p>
+      <ul>
+        <li>Heart rate, HRV (heart rate variability), and cardiovascular metrics</li>
+        <li>Sleep quality, duration, and sleep stage data</li>
+        <li>Activity levels, steps, calories, and recovery scores</li>
+        <li>Body composition data including weight, BMI, and body fat percentage</li>
+        <li>Workout data including exercise type, duration, and intensity</li>
+      </ul>
+
+      <h3>How We Use Wearable Data</h3>
+      <p>Wearable and health device data collected through VitalCommand IQ is used exclusively to:</p>
+      <ul>
+        <li>Display personal health dashboards and trend visualizations within VitalCommand IQ</li>
+        <li>Generate personalized health insights and AI-powered coaching recommendations</li>
+        <li>Calculate physiological age estimates and wellness scores</li>
+        <li>Provide exercise and recovery recommendations within the platform</li>
+      </ul>
+
+      <div class="info-box">
+        <p><strong>We do not use wearable or health device data for insurance underwriting decisions, nor do we share it with insurance carriers or underwriters without your separate, explicit, written consent.</strong></p>
+      </div>
+
+      <h3>Revoking Access</h3>
+      <p>You may revoke our access to your wearable device data at any time by disconnecting the integration within your VitalCommand IQ account settings, or by revoking authorization directly through your device manufacturer's account settings (WHOOP app, Withings account, Garmin Connect). Revocation will stop future data collection but does not automatically delete previously collected data — see Section 8 for data deletion requests.</p>
+    </div>
+
+    <div class="pp-section" id="section-6">
+      <h2>6. Cookies & Tracking Technologies</h2>
+      <p>Our websites use cookies and similar tracking technologies to enhance your experience and understand how our platforms are used.</p>
+      <h3>Types of Cookies We Use</h3>
+      <ul>
+        <li><strong>Essential Cookies:</strong> Required for core platform functionality including login sessions and security</li>
+        <li><strong>Analytics Cookies:</strong> Help us understand website traffic and usage patterns (e.g., Google Analytics)</li>
+        <li><strong>Marketing Cookies:</strong> Used to deliver relevant advertising on third-party platforms where applicable</li>
+        <li><strong>Preference Cookies:</strong> Remember your settings and preferences across visits</li>
+      </ul>
+      <p>Most browsers allow you to control cookies through their settings. Disabling certain cookies may affect the functionality of our platforms.</p>
+    </div>
+
+    <div class="pp-section" id="section-7">
+      <h2>7. Data Security</h2>
+      <p>We implement industry-standard security measures to protect your personal information, including:</p>
+      <ul>
+        <li>TLS/SSL encryption for all data transmission</li>
+        <li>Encrypted database storage through Supabase with row-level security</li>
+        <li>HMAC-SHA256 signed authentication tokens for platform access</li>
+        <li>Role-based access controls limiting data access to authorized personnel</li>
+        <li>CORS lockdown on all API endpoints via Railway proxy</li>
+        <li>Regular security reviews of platform integrations and data flows</li>
+      </ul>
+      <p>While we take significant precautions to protect your information, no method of transmission over the internet or electronic storage is 100% secure. We encourage you to use strong, unique passwords and to report any suspected security vulnerabilities to us promptly.</p>
+    </div>
+
+    <div class="pp-section" id="section-8">
+      <h2>8. Data Retention</h2>
+      <p>We retain your personal information for as long as necessary to fulfill the purposes outlined in this policy, or as required by law:</p>
+      <ul>
+        <li><strong>Insurance application and policy data:</strong> Retained for a minimum of 7 years per state insurance regulations</li>
+        <li><strong>Agent contracting records:</strong> Retained for the duration of the agency relationship plus 5 years</li>
+        <li><strong>CRM and communication logs:</strong> Retained for 3 years for compliance and audit purposes</li>
+        <li><strong>Website analytics data:</strong> Retained for 26 months in aggregated form</li>
+        <li><strong>Wearable health data:</strong> Retained for the life of your VitalCommand IQ account; deleted within 30 days of account closure or upon written request</li>
+        <li><strong>Legacy Wishes™ data:</strong> Retained indefinitely while the associated policy is active, or until your written request for deletion</li>
+      </ul>
+      <p>To request deletion of your data outside of required retention periods, contact us at <a href="mailto:privacy@legacyguard.insure">privacy@legacyguard.insure</a>.</p>
+    </div>
+
+    <div class="pp-section" id="section-9">
+      <h2>9. Your Rights & Choices</h2>
+      <p>Depending on your state of residence, you may have the following rights regarding your personal information:</p>
+      <ul>
+        <li><strong>Right to Access:</strong> Request a copy of the personal information we hold about you</li>
+        <li><strong>Right to Correction:</strong> Request correction of inaccurate or incomplete information</li>
+        <li><strong>Right to Deletion:</strong> Request deletion of your personal information (subject to legal retention requirements)</li>
+        <li><strong>Right to Opt-Out:</strong> Opt out of marketing communications at any time via unsubscribe links or by contacting us directly</li>
+        <li><strong>Right to Data Portability:</strong> Request your data in a portable, machine-readable format where technically feasible</li>
+        <li><strong>Right to Restrict Processing:</strong> Request that we limit how we use your data in certain circumstances</li>
+      </ul>
+      <p>To exercise any of these rights, contact us at <a href="mailto:privacy@legacyguard.insure">privacy@legacyguard.insure</a> or write to us at the address below. We will respond within 30 days of receiving a verifiable request.</p>
+    </div>
+
+    <div class="pp-section" id="section-10">
+      <h2>10. Children's Privacy</h2>
+      <p>Our websites and platforms are not directed to children under the age of 13, and we do not knowingly collect personal information from children under 13. If we become aware that we have inadvertently collected information from a child under 13, we will delete it promptly. If you believe we have collected information from a child, please contact us immediately at <a href="mailto:privacy@legacyguard.insure">privacy@legacyguard.insure</a>.</p>
+    </div>
+
+    <div class="pp-section" id="section-11">
+      <h2>11. Third-Party Links</h2>
+      <p>Our websites may contain links to third-party websites, including carrier websites, the SureLC contracting portal, lead vendor platforms, and other insurance resources. This Privacy Policy does not apply to those third-party sites. We encourage you to review the privacy policies of any third-party websites you visit through links on our platforms.</p>
+    </div>
+
+    <div class="pp-section" id="section-12">
+      <h2>12. SMS & Text Messaging</h2>
+      <p>Legacy Guard and its agents may use two-way SMS messaging to communicate with clients and prospects through our iAgentIQ CRM platform, operating via the phone number (601) 706-3907 and agent-assigned numbers.</p>
+      <h3>Consent</h3>
+      <p>By providing your mobile phone number on any of our forms or to a Legacy Guard agent, you consent to receive text messages related to insurance quotes, appointment reminders, policy follow-ups, and related communications.</p>
+      <h3>Message Frequency & Costs</h3>
+      <p>Message frequency varies based on your interactions with us. Standard message and data rates may apply depending on your carrier plan.</p>
+      <h3>Opt-Out</h3>
+      <p>You may opt out of SMS communications at any time by replying <strong>STOP</strong> to any text message you receive from us. You may also opt out by contacting us directly. After opting out, you will receive a single confirmation message.</p>
+      <h3>Help</h3>
+      <p>For help, reply <strong>HELP</strong> to any text message or contact us at <a href="mailto:privacy@legacyguard.insure">privacy@legacyguard.insure</a>.</p>
+    </div>
+
+    <div class="pp-section" id="section-13">
+      <h2>13. California Residents (CCPA)</h2>
+      <p>If you are a California resident, the California Consumer Privacy Act (CCPA) provides you with specific rights regarding your personal information.</p>
+      <h3>Categories of Information Collected</h3>
+      <p>In the past 12 months, we have collected the following categories of personal information: identifiers, personal information listed in Cal. Civ. Code §1798.80(e), commercial information, internet activity information, geolocation data, and inferences drawn from the above.</p>
+      <h3>Right to Know</h3>
+      <p>You have the right to request disclosure of the categories and specific pieces of personal information we have collected about you, the sources of that information, the business purposes for collecting it, and the categories of third parties with whom it is shared.</p>
+      <h3>Right to Delete</h3>
+      <p>You have the right to request deletion of personal information we have collected about you, subject to certain exceptions permitted by law.</p>
+      <h3>Non-Discrimination</h3>
+      <p>We will not discriminate against you for exercising any of your CCPA rights.</p>
+      <h3>How to Submit a Request</h3>
+      <p>To exercise your California privacy rights, contact us at <a href="mailto:privacy@legacyguard.insure">privacy@legacyguard.insure</a> with "California Privacy Rights Request" in the subject line.</p>
+    </div>
+
+    <div class="pp-section" id="section-14">
+      <h2>14. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time to reflect changes in our practices, legal requirements, or platform capabilities. When we make material changes, we will update the "Last Updated" date at the top of this policy and, where appropriate, notify you by email or by posting a notice on our websites.</p>
+      <p>Your continued use of our websites or services after the effective date of any updated policy constitutes your acceptance of the updated terms. We encourage you to review this policy periodically.</p>
+    </div>
+
+    <div class="pp-section" id="section-15">
+      <h2>15. Contact Us</h2>
+      <p>If you have questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:</p>
+      <div class="contact-block">
+        <h3>Privacy & Compliance</h3>
+        <p><strong style="color:var(--gold-light);">Legacy Guard, Inc. dba QuoteIt.insure</strong></p>
+        <p>Madison, Mississippi</p>
+        <p>NPN: 87604 · Licensed in 34 States</p>
+        <br>
+        <p>Email: <a href="mailto:privacy@legacyguard.insure">privacy@legacyguard.insure</a></p>
+        <p>Phone: <a href="tel:+16017063907">(601) 706-3907</a></p>
+        <p>Website: <a href="https://legacyguard.insure">legacyguard.insure</a></p>
+        <br>
+        <p style="font-size:0.8rem; font-style:italic; color:rgba(255,255,255,0.3);">"But seek first His kingdom and His righteousness, and all these things will be provided to you." — Matthew 6:33</p>
+      </div>
+    </div>
+
+  </article>
+</div>
+
+<div class="gold-bar"></div>
+
+<footer>
+  <div class="footer-logo">Legacy<span>Guard</span></div>
+  <div class="footer-links">
+    <a href="index.html">Agent Opportunity</a>
+    <a href="https://quoteit.insure" target="_blank">QuoteIt.insure</a>
+    <a href="https://iagentiq.com" target="_blank">iAgentIQ.com</a>
+    <a href="privacy.html">Privacy Policy</a>
+  </div>
+  <div class="footer-copy">
+    © 2025 Legacy Guard, Inc. dba QuoteIt.insure · NPN: 87604 · Madison, MS<br>
+    Licensed in 34 States. This privacy policy was last updated March 2025.
+  </div>
+</footer>
+
+<script>
+  // Active TOC highlight on scroll
+  const sections = document.querySelectorAll('.pp-section');
+  const tocLinks = document.querySelectorAll('.pp-toc a');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        tocLinks.forEach(link => {
+          link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id);
+        });
+      }
+    });
+  }, { rootMargin: '-20% 0px -70% 0px' });
+  sections.forEach(s => observer.observe(s));
+</script>
+</body>
+</html>

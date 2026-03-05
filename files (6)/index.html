@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Build Your Legacy | Legacy Guard Agent Opportunity</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0B1B3A;--navy-mid:#162B56;--navy-light:#1E3A6E;--gold:#C8922A;--gold-light:#E8B94A;--gold-pale:#F5DFA0;--cream:#FAF6EE;--white:#FFFFFF;--text:#1A2540;}
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text);overflow-x:hidden;}
+
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:18px 48px;background:rgba(11,27,58,0.96);backdrop-filter:blur(14px);border-bottom:1px solid rgba(200,146,42,0.25);transition:border-color 0.3s;}
+  .nav-logo{font-family:'Bebas Neue',sans-serif;font-size:1.6rem;letter-spacing:0.12em;color:var(--gold-light);}
+  .nav-logo span{color:var(--white);}
+  .nav-links{display:flex;gap:22px;align-items:center;}
+  .nav-links a{font-size:0.78rem;letter-spacing:0.07em;text-transform:uppercase;color:rgba(255,255,255,0.6);text-decoration:none;transition:color 0.2s;}
+  .nav-links a:hover{color:var(--gold-light);}
+  .nav-cta{background:var(--gold)!important;color:var(--navy)!important;font-weight:700!important;padding:9px 22px;border-radius:2px;}
+  .nav-cta:hover{background:var(--gold-light)!important;}
+
+  .btn-primary{background:var(--gold);color:var(--navy);font-weight:700;font-size:0.88rem;letter-spacing:0.08em;text-transform:uppercase;padding:16px 36px;border:none;border-radius:2px;cursor:pointer;text-decoration:none;display:inline-block;transition:all 0.25s;box-shadow:0 4px 24px rgba(200,146,42,0.4);}
+  .btn-primary:hover{background:var(--gold-light);transform:translateY(-2px);box-shadow:0 8px 32px rgba(200,146,42,0.55);}
+  .btn-outline{background:transparent;color:var(--white);font-weight:500;font-size:0.88rem;letter-spacing:0.08em;text-transform:uppercase;padding:15px 36px;border:1px solid rgba(255,255,255,0.25);border-radius:2px;cursor:pointer;text-decoration:none;display:inline-block;transition:all 0.25s;}
+  .btn-outline:hover{border-color:var(--gold);color:var(--gold-light);}
+
+  .hero{position:relative;min-height:100vh;display:flex;align-items:center;background:var(--navy);overflow:hidden;}
+  .hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 70% 50%,rgba(30,58,110,0.7),transparent 70%),radial-gradient(ellipse 50% 50% at 10% 90%,rgba(200,146,42,0.1),transparent 60%),radial-gradient(ellipse 30% 30% at 90% 10%,rgba(200,146,42,0.08),transparent 60%);}
+  .hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(200,146,42,0.05) 1px,transparent 1px),linear-gradient(90deg,rgba(200,146,42,0.05) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse 90% 90% at 50% 50%,black 0%,transparent 100%);}
+  .hero-content{position:relative;z-index:2;max-width:1200px;margin:0 auto;padding:130px 48px 90px;width:100%;}
+  .hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(200,146,42,0.12);border:1px solid rgba(200,146,42,0.4);color:var(--gold-light);font-size:0.73rem;letter-spacing:0.14em;text-transform:uppercase;padding:7px 16px;border-radius:2px;margin-bottom:30px;animation:fadeUp 0.8s ease both;}
+  .hero-badge::before{content:'';width:6px;height:6px;background:var(--gold);border-radius:50%;animation:blink 2s infinite;}
+  @keyframes blink{0%,100%{opacity:1;}50%{opacity:0.3;}}
+  .hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3.8rem,7.5vw,7rem);font-weight:300;line-height:0.95;color:var(--white);animation:fadeUp 0.9s 0.1s ease both;}
+  .hero h1 em{font-style:italic;color:var(--gold-light);}
+  .hero h1 strong{font-weight:700;display:block;}
+  .hero-sub{font-size:1.05rem;color:rgba(255,255,255,0.58);max-width:600px;line-height:1.8;margin:30px 0 48px;font-weight:300;animation:fadeUp 0.9s 0.2s ease both;}
+  .hero-actions{display:flex;gap:16px;flex-wrap:wrap;animation:fadeUp 0.9s 0.3s ease both;}
+  .hero-stats{display:flex;gap:48px;margin-top:70px;padding-top:44px;border-top:1px solid rgba(255,255,255,0.07);animation:fadeUp 0.9s 0.4s ease both;flex-wrap:wrap;}
+  .stat-num{font-family:'Bebas Neue',sans-serif;font-size:2.6rem;color:var(--gold-light);letter-spacing:0.04em;line-height:1;}
+  .stat-label{font-size:0.73rem;color:rgba(255,255,255,0.4);text-transform:uppercase;letter-spacing:0.1em;margin-top:4px;}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:translateY(0);}}
+
+  .marquee-strip{background:var(--gold);padding:12px 0;overflow:hidden;white-space:nowrap;}
+  .marquee-track{display:inline-block;animation:marquee 34s linear infinite;}
+  .marquee-track span{font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:0.2em;color:var(--navy);margin:0 32px;}
+  .marquee-track span::before{content:'★ ';}
+  @keyframes marquee{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+  .gold-divider{height:3px;background:linear-gradient(90deg,var(--navy),var(--gold),var(--gold-light),var(--gold),var(--navy));}
+
+  .section{max-width:1200px;margin:0 auto;padding:100px 48px;}
+  .section-label{font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:14px;display:flex;align-items:center;gap:12px;}
+  .section-label::before{content:'';width:32px;height:1px;background:var(--gold);}
+  .section-label.light{color:var(--gold-light);}
+  .section-label.light::before{background:var(--gold-light);}
+  .section-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2.2rem,4vw,3.4rem);font-weight:600;line-height:1.1;color:var(--navy);margin-bottom:20px;}
+  .section-title.light{color:var(--white);}
+  .section-title em{font-style:italic;color:var(--gold);}
+  .section-title.light em{color:var(--gold-light);}
+  .section-intro{font-size:1.02rem;color:#4A5568;line-height:1.78;max-width:680px;}
+  .section-intro.light{color:rgba(255,255,255,0.55);}
+
+  /* WHO IS THIS FOR */
+  .paths-bg{background:var(--white);}
+  .paths-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;margin-top:56px;}
+  .path-card{background:var(--cream);padding:38px 30px;position:relative;overflow:hidden;transition:background 0.3s;}
+  .path-card:hover{background:var(--navy);}
+  .path-card:hover .path-title,.path-card:hover .path-tag-n{color:var(--white);}
+  .path-card:hover .path-body{color:rgba(255,255,255,0.52);}
+  .path-card:hover .path-num{color:rgba(200,146,42,0.15);}
+  .path-num{font-family:'Bebas Neue',sans-serif;font-size:4.5rem;color:rgba(11,27,58,0.05);line-height:1;margin-bottom:-10px;transition:color 0.3s;}
+  .path-title{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:600;color:var(--navy);margin-bottom:10px;transition:color 0.3s;}
+  .path-body{font-size:0.86rem;color:#5A6476;line-height:1.72;transition:color 0.3s;}
+  .path-tag-n{display:inline-block;margin-top:16px;font-size:0.68rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid var(--gold);padding-bottom:2px;transition:color 0.3s;}
+
+  /* LIFESTYLE BAR */
+  .lifestyle-bar{background:var(--navy-mid);border-top:1px solid rgba(200,146,42,0.12);border-bottom:1px solid rgba(200,146,42,0.12);}
+  .lifestyle-inner{max-width:1200px;margin:0 auto;padding:48px;display:grid;grid-template-columns:repeat(4,1fr);gap:2px;}
+  .lf-item{padding:30px 26px;text-align:center;border-right:1px solid rgba(255,255,255,0.05);}
+  .lf-item:last-child{border-right:none;}
+  .lf-icon{font-size:2rem;margin-bottom:12px;}
+  .lf-title{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:600;color:var(--white);margin-bottom:8px;}
+  .lf-desc{font-size:0.82rem;color:rgba(255,255,255,0.42);line-height:1.65;}
+
+  /* PRODUCTS */
+  .products-bg{background:var(--navy);}
+  .products-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:56px;}
+  .product-card{background:var(--navy-mid);padding:38px 32px;position:relative;overflow:hidden;transition:background 0.3s;}
+  .product-card:hover{background:var(--navy-light);}
+  .product-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform 0.4s;}
+  .product-card:hover::before{transform:scaleX(1);}
+  .product-icon{width:50px;height:50px;background:rgba(200,146,42,0.12);border:1px solid rgba(200,146,42,0.28);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:22px;}
+  .product-card h3{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:600;color:var(--white);margin-bottom:12px;}
+  .product-card p{font-size:0.87rem;color:rgba(255,255,255,0.52);line-height:1.7;}
+  .carrier-tags{margin-top:18px;display:flex;flex-wrap:wrap;gap:6px;}
+  .carrier-tag{font-size:0.68rem;letter-spacing:0.05em;color:var(--gold-pale);background:rgba(200,146,42,0.1);border:1px solid rgba(200,146,42,0.2);padding:3px 10px;border-radius:2px;}
+
+  /* NOT LICENSED */
+  .license-bg{background:var(--cream);}
+  .license-layout{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;margin-top:56px;}
+  .examfx-card{background:var(--white);border-radius:4px;overflow:hidden;box-shadow:0 8px 40px rgba(0,0,0,0.1);border:1px solid rgba(11,27,58,0.08);}
+  .examfx-header{background:var(--navy);padding:26px 30px;display:flex;align-items:center;gap:16px;}
+  .examfx-logo-box{background:var(--gold);border-radius:3px;padding:7px 14px;font-family:'Bebas Neue',sans-serif;font-size:1.1rem;letter-spacing:0.12em;color:var(--navy);white-space:nowrap;}
+  .examfx-header-text h3{font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--white);font-weight:600;}
+  .examfx-header-text p{font-size:0.76rem;color:rgba(255,255,255,0.38);margin-top:2px;}
+  .examfx-body{padding:28px 30px;}
+  .examfx-stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(11,27,58,0.07);border-radius:3px;margin-bottom:22px;}
+  .examfx-stat{background:var(--cream);padding:16px 10px;text-align:center;}
+  .examfx-stat-num{font-family:'Bebas Neue',sans-serif;font-size:1.8rem;color:var(--navy);line-height:1;}
+  .examfx-stat-label{font-size:0.66rem;color:#9CA3AF;letter-spacing:0.06em;text-transform:uppercase;margin-top:3px;}
+  .examfx-feat{display:flex;align-items:center;gap:10px;font-size:0.85rem;color:#4A5568;padding:8px 0;border-bottom:1px solid rgba(11,27,58,0.06);}
+  .examfx-feat:last-of-type{border-bottom:none;}
+  .examfx-feat::before{content:'✓';color:var(--gold);font-weight:700;min-width:14px;}
+  .examfx-cta{display:block;text-align:center;background:var(--navy);color:var(--white);text-decoration:none;font-weight:600;font-size:0.85rem;letter-spacing:0.08em;text-transform:uppercase;padding:14px;border-radius:2px;margin-top:18px;transition:background 0.2s;}
+  .examfx-cta:hover{background:var(--navy-light);}
+  .examfx-note{font-size:0.72rem;color:#9CA3AF;text-align:center;margin-top:8px;}
+  .license-info h3{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:600;color:var(--navy);margin-bottom:14px;line-height:1.1;}
+  .license-info h3 em{font-style:italic;color:var(--gold);}
+  .license-info p{font-size:0.93rem;color:#4A5568;line-height:1.78;margin-bottom:14px;}
+  .license-highlight{font-size:0.9rem;color:var(--gold);font-weight:600;margin-bottom:20px!important;}
+  .lic-steps{display:flex;flex-direction:column;gap:14px;margin-top:20px;}
+  .lic-step{display:flex;gap:14px;align-items:flex-start;}
+  .lic-num{width:30px;height:30px;min-width:30px;background:var(--navy);color:var(--gold);font-family:'Bebas Neue',sans-serif;font-size:1rem;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-top:1px;}
+  .lic-txt{font-size:0.87rem;color:#4A5568;line-height:1.65;}
+  .lic-txt strong{color:var(--navy);}
+
+  /* LEADS */
+  .leads-layout{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;margin-top:64px;}
+  .lead-steps{display:flex;flex-direction:column;}
+  .lead-step{display:flex;gap:22px;padding:24px 0;border-bottom:1px solid rgba(11,27,58,0.07);}
+  .lead-step:last-child{border-bottom:none;}
+  .lead-step-icon{width:50px;height:50px;min-width:50px;background:var(--navy);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;}
+  .lead-step h4{font-weight:600;font-size:0.96rem;color:var(--navy);margin-bottom:5px;}
+  .lead-step p{font-size:0.86rem;color:#5A6476;line-height:1.65;}
+  .lpc{background:var(--navy);border-radius:4px;padding:34px;color:white;position:relative;overflow:hidden;}
+  .lpc::after{content:'';position:absolute;top:-60px;right:-60px;width:200px;height:200px;background:radial-gradient(circle,rgba(200,146,42,0.18),transparent 70%);border-radius:50%;}
+  .lpc-head{font-size:0.7rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold-light);margin-bottom:22px;display:flex;align-items:center;gap:10px;}
+  .lpc-head::before{content:'';width:8px;height:8px;background:#6EE7B7;border-radius:50%;}
+  .lpc-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,0.06);border-radius:4px;margin-bottom:22px;}
+  .lpc-s{background:rgba(255,255,255,0.03);padding:16px 10px;text-align:center;}
+  .lpc-s-num{font-family:'Bebas Neue',sans-serif;font-size:1.7rem;color:var(--gold-light);line-height:1;}
+  .lpc-s-lab{font-size:0.67rem;color:rgba(255,255,255,0.33);letter-spacing:0.06em;margin-top:3px;}
+  .lpc-feat{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.05);font-size:0.86rem;color:rgba(255,255,255,0.63);}
+  .lpc-feat:last-child{border-bottom:none;}
+  .lpc-feat::before{content:'✓';color:var(--gold);font-weight:700;min-width:14px;}
+  .lpc-note{font-size:0.72rem;color:rgba(255,255,255,0.27);margin-top:16px;line-height:1.6;font-style:italic;}
+
+  /* WEEK IN THE LIFE */
+  .week-bg{background:var(--navy);}
+  .week-layout{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start;margin-top:56px;}
+  .week-sched{display:flex;flex-direction:column;gap:2px;}
+  .week-day{background:var(--navy-mid);padding:18px 24px;display:flex;gap:18px;align-items:center;transition:background 0.2s;}
+  .week-day:hover{background:var(--navy-light);}
+  .wd-name{font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:0.1em;color:var(--gold);min-width:120px;}
+  .wd-desc{font-size:0.84rem;color:rgba(255,255,255,0.52);line-height:1.5;flex:1;}
+  .wd-tag{font-size:0.66rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:3px 11px;border-radius:20px;white-space:nowrap;margin-left:auto;}
+  .tag-a{background:rgba(200,146,42,0.2);color:var(--gold-light);}
+  .tag-b{background:rgba(52,211,153,0.15);color:#6EE7B7;}
+  .tag-c{background:rgba(255,255,255,0.05);color:rgba(255,255,255,0.3);}
+  .week-callout{background:rgba(200,146,42,0.08);border:1px solid rgba(200,146,42,0.18);border-radius:4px;padding:22px 26px;margin-top:16px;}
+  .week-callout p{font-size:0.87rem;color:rgba(255,255,255,0.58);line-height:1.72;}
+  .week-callout strong{color:var(--gold-light);}
+  .ec{background:var(--white);border-radius:4px;overflow:hidden;box-shadow:0 12px 48px rgba(0,0,0,0.28);}
+  .ec-head{background:var(--gold);padding:20px 26px;}
+  .ec-head h3{font-family:'Bebas Neue',sans-serif;font-size:1.35rem;letter-spacing:0.1em;color:var(--navy);}
+  .ec-head p{font-size:0.76rem;color:rgba(11,27,58,0.6);margin-top:2px;}
+  .ec-body{padding:6px 26px 0;}
+  .ec-row{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid rgba(11,27,58,0.06);}
+  .ec-row:last-child{border-bottom:none;}
+  .ec-label{font-size:0.84rem;color:#6B7280;}
+  .ec-value{font-size:0.93rem;font-weight:600;color:var(--navy);}
+  .ec-value.gold{color:var(--gold);}
+  .ec-total{background:var(--navy);padding:22px 26px;display:flex;justify-content:space-between;align-items:center;}
+  .ec-total-label{font-size:0.76rem;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.45);}
+  .ec-total-sub{font-size:0.68rem;color:rgba(255,255,255,0.27);margin-top:3px;}
+  .ec-big{font-family:'Bebas Neue',sans-serif;font-size:2.4rem;color:var(--gold-light);letter-spacing:0.04em;}
+  .ec-cta{padding:18px 26px;background:var(--cream);display:flex;align-items:center;gap:16px;}
+  .ec-cta p{font-size:0.82rem;color:#6B7280;line-height:1.55;flex:1;}
+  .ec-dis{font-size:0.7rem;color:#9CA3AF;padding:0 26px 18px;line-height:1.55;}
+
+  /* TRAINING */
+  .training-bg{background:var(--cream);}
+  .training-layout{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;margin-top:56px;}
+  .lgu-card{background:var(--navy);border-radius:4px;overflow:hidden;box-shadow:0 8px 36px rgba(0,0,0,0.14);}
+  .lgu-head{background:linear-gradient(135deg,var(--navy-light),var(--navy));padding:30px;border-bottom:2px solid var(--gold);position:relative;overflow:hidden;}
+  .lgu-head::before{content:'';position:absolute;top:-40px;right:-40px;width:160px;height:160px;background:radial-gradient(circle,rgba(200,146,42,0.2),transparent 70%);border-radius:50%;}
+  .lgu-tag{font-family:'Bebas Neue',sans-serif;font-size:0.85rem;letter-spacing:0.18em;color:var(--gold);margin-bottom:6px;}
+  .lgu-title{font-family:'Cormorant Garamond',serif;font-size:1.75rem;color:var(--white);font-weight:600;line-height:1.1;}
+  .lgu-sub{font-size:0.78rem;color:rgba(255,255,255,0.38);margin-top:5px;}
+  .lgu-body{padding:26px;}
+  .lgu-feat{display:flex;align-items:flex-start;gap:12px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,0.05);}
+  .lgu-feat:last-child{border-bottom:none;}
+  .lgu-fi{width:34px;height:34px;min-width:34px;background:rgba(200,146,42,0.12);border:1px solid rgba(200,146,42,0.22);border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:0.95rem;}
+  .lgu-ft{font-size:0.88rem;font-weight:600;color:var(--white);margin-bottom:2px;}
+  .lgu-fd{font-size:0.78rem;color:rgba(255,255,255,0.42);line-height:1.55;}
+  .lgu-avail{background:rgba(200,146,42,0.08);border-top:1px solid rgba(200,146,42,0.14);padding:14px 26px;display:flex;align-items:center;gap:8px;font-size:0.78rem;color:var(--gold-light);}
+  .lgu-avail::before{content:'🕐';}
+  .tp-list{display:flex;flex-direction:column;}
+  .tp-item{padding:26px 0;border-bottom:1px solid rgba(11,27,58,0.08);display:flex;gap:18px;align-items:flex-start;}
+  .tp-item:last-child{border-bottom:none;}
+  .tp-icon{width:46px;height:46px;min-width:46px;background:var(--navy);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:1.25rem;}
+  .tp-item h4{font-weight:600;color:var(--navy);margin-bottom:5px;font-size:0.96rem;}
+  .tp-item p{font-size:0.86rem;color:#5A6476;line-height:1.65;}
+
+  /* PLATFORM */
+  .aio-bg{background:var(--white);}
+  .aio-big{font-family:'Bebas Neue',sans-serif;font-size:clamp(3rem,8vw,7rem);line-height:0.9;letter-spacing:0.04em;color:var(--navy);margin:36px 0 22px;}
+  .aio-big .acc{color:var(--gold);}
+  .aio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:52px;}
+  .aio-card{background:var(--cream);border:1px solid rgba(11,27,58,0.07);padding:30px 26px;border-radius:4px;transition:all 0.3s;position:relative;overflow:hidden;}
+  .aio-card:hover{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 12px 36px rgba(0,0,0,0.09);}
+  .aio-card.feat{background:var(--navy);border-color:var(--gold);}
+  .aio-card.feat h3{color:var(--white);}
+  .aio-card.feat p{color:rgba(255,255,255,0.52);}
+  .feat-badge{position:absolute;top:-1px;right:18px;background:var(--gold);color:var(--navy);font-size:0.62rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;padding:4px 11px;border-radius:0 0 3px 3px;}
+  .aio-icon{font-size:1.9rem;margin-bottom:16px;}
+  .aio-card h3{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:600;color:var(--navy);margin-bottom:9px;}
+  .aio-card p{font-size:0.84rem;color:#6B7280;line-height:1.65;}
+  .aio-feats{margin-top:14px;display:flex;flex-direction:column;gap:6px;}
+  .aif{font-size:0.78rem;display:flex;align-items:center;gap:7px;}
+  .aif.d{color:#6B7280;}
+  .aif.l{color:rgba(255,255,255,0.58);}
+  .aif::before{content:'✓';color:var(--gold);font-weight:700;min-width:14px;}
+
+  /* OPPORTUNITY */
+  .opp-bg{background:var(--navy);position:relative;overflow:hidden;}
+  .opp-bg::before{content:'';position:absolute;top:-200px;right:-200px;width:700px;height:700px;background:radial-gradient(circle,rgba(200,146,42,0.07),transparent 70%);border-radius:50%;pointer-events:none;}
+  .opp-layout{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;margin-top:56px;}
+  .income-tiers{display:flex;flex-direction:column;gap:10px;}
+  .income-tier{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);padding:20px 24px;border-radius:4px;display:flex;align-items:center;justify-content:space-between;transition:all 0.3s;}
+  .income-tier:hover{background:rgba(200,146,42,0.08);border-color:rgba(200,146,42,0.3);}
+  .tier-level{font-size:0.68rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--gold);margin-bottom:2px;}
+  .tier-name{font-weight:600;color:var(--white);font-size:0.92rem;}
+  .tier-income{font-family:'Bebas Neue',sans-serif;font-size:1.9rem;color:var(--gold-light);letter-spacing:0.04em;text-align:right;line-height:1;}
+  .tier-income-label{font-size:0.66rem;color:rgba(255,255,255,0.28);text-align:right;}
+  .income-disclaimer{font-size:0.68rem;color:rgba(255,255,255,0.18);margin-top:10px;line-height:1.5;}
+  .benefits-list{display:flex;flex-direction:column;gap:20px;}
+  .benefit-item{display:flex;gap:16px;align-items:flex-start;}
+  .benefit-icon{width:44px;height:44px;min-width:44px;background:rgba(200,146,42,0.12);border:1px solid rgba(200,146,42,0.22);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;}
+  .benefit-item h4{font-weight:600;color:var(--white);margin-bottom:4px;font-size:0.93rem;}
+  .benefit-item p{font-size:0.84rem;color:rgba(255,255,255,0.44);line-height:1.65;}
+
+  /* REGISTER */
+  .register-bg{background:var(--cream);}
+  .register-layout{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;margin-top:56px;}
+  .reg-form{background:var(--white);border:1px solid rgba(11,27,58,0.1);border-radius:4px;padding:42px 38px;box-shadow:0 4px 28px rgba(0,0,0,0.07);}
+  .reg-form h3{font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:600;color:var(--navy);margin-bottom:6px;}
+  .reg-form > p{font-size:0.86rem;color:#6B7280;margin-bottom:26px;line-height:1.6;}
+  .fg{margin-bottom:15px;}
+  .fg label{display:block;font-size:0.73rem;font-weight:600;text-transform:uppercase;letter-spacing:0.08em;color:var(--navy);margin-bottom:6px;}
+  .fg input,.fg select{width:100%;padding:11px 14px;border:1px solid rgba(11,27,58,0.14);border-radius:2px;font-family:'DM Sans',sans-serif;font-size:0.91rem;color:var(--text);background:var(--cream);transition:all 0.2s;outline:none;}
+  .fg input:focus,.fg select:focus{border-color:var(--gold);background:var(--white);box-shadow:0 0 0 3px rgba(200,146,42,0.08);}
+  .fr{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+  .fsub{width:100%;padding:14px;background:var(--navy);color:var(--white);border:none;border-radius:2px;font-family:'DM Sans',sans-serif;font-size:0.87rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer;margin-top:6px;transition:all 0.25s;}
+  .fsub:hover{background:var(--navy-light);transform:translateY(-1px);}
+  .fnote{text-align:center;font-size:0.74rem;color:#9CA3AF;margin-top:12px;line-height:1.55;}
+  .contract-panel{display:flex;flex-direction:column;gap:18px;}
+  .contract-box{background:var(--navy);border-radius:4px;padding:36px;color:white;position:relative;overflow:hidden;}
+  .contract-box::before{content:'';position:absolute;bottom:-60px;right:-60px;width:200px;height:200px;background:radial-gradient(circle,rgba(200,146,42,0.14),transparent 70%);border-radius:50%;}
+  .contract-box h3{font-family:'Cormorant Garamond',serif;font-size:1.45rem;color:var(--white);margin-bottom:10px;}
+  .contract-box p{font-size:0.86rem;color:rgba(255,255,255,0.48);line-height:1.65;margin-bottom:20px;}
+  .contract-btn{display:inline-flex;align-items:center;gap:9px;background:var(--gold);color:var(--navy);font-weight:700;font-size:0.84rem;letter-spacing:0.08em;text-transform:uppercase;padding:13px 26px;border-radius:2px;text-decoration:none;transition:all 0.25s;}
+  .contract-btn:hover{background:var(--gold-light);transform:translateY(-2px);}
+  .steps-box{background:var(--white);border:1px solid rgba(11,27,58,0.08);border-radius:4px;padding:28px;box-shadow:0 2px 12px rgba(0,0,0,0.04);}
+  .steps-box h4{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:600;color:var(--navy);margin-bottom:16px;}
+  .s-item{display:flex;align-items:flex-start;gap:12px;margin-bottom:13px;}
+  .s-num{width:26px;height:26px;min-width:26px;background:var(--navy);color:var(--gold);font-family:'Bebas Neue',sans-serif;font-size:0.95rem;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-top:1px;}
+  .s-txt{font-size:0.85rem;color:#4B5563;line-height:1.6;}
+  .s-txt strong{color:var(--navy);}
+
+  .scripture-band{background:var(--gold);padding:40px 48px;text-align:center;}
+  .scripture-text{font-family:'Cormorant Garamond',serif;font-size:clamp(1.3rem,2.5vw,1.9rem);font-style:italic;color:var(--navy);max-width:800px;margin:0 auto;line-height:1.5;}
+  .scripture-ref{font-size:0.78rem;font-weight:700;letter-spacing:0.12em;color:rgba(11,27,58,0.52);text-transform:uppercase;margin-top:10px;font-family:'DM Sans',sans-serif;}
+
+  footer{background:var(--navy);border-top:1px solid rgba(200,146,42,0.2);padding:52px 48px 38px;}
+  .footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:52px;margin-bottom:36px;}
+  .f-logo{font-family:'Bebas Neue',sans-serif;font-size:2.1rem;color:var(--gold-light);letter-spacing:0.12em;margin-bottom:10px;}
+  .f-logo span{color:var(--white);}
+  .f-tagline{font-size:0.82rem;color:rgba(255,255,255,0.3);line-height:1.65;max-width:280px;margin-bottom:16px;}
+  .f-lic{font-size:0.7rem;color:rgba(255,255,255,0.18);line-height:1.7;}
+  .f-col h5{font-size:0.7rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;}
+  .f-col a{display:block;font-size:0.82rem;color:rgba(255,255,255,0.36);text-decoration:none;margin-bottom:8px;transition:color 0.2s;}
+  .f-col a:hover{color:var(--gold-light);}
+  .footer-bottom{max-width:1200px;margin:0 auto;padding-top:20px;border-top:1px solid rgba(255,255,255,0.06);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+  .f-copy{font-size:0.71rem;color:rgba(255,255,255,0.17);}
+
+  .modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.72);z-index:999;align-items:center;justify-content:center;}
+  .modal-overlay.open{display:flex;}
+  .modal{background:var(--white);border-radius:4px;padding:44px;max-width:480px;width:90%;text-align:center;animation:fadeUp 0.3s ease;position:relative;}
+  .modal h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;color:var(--navy);margin-bottom:10px;}
+  .modal p{color:#6B7280;line-height:1.65;font-size:0.9rem;margin-bottom:22px;}
+  .modal-close{position:absolute;top:14px;right:14px;background:none;border:none;font-size:1.4rem;cursor:pointer;color:#9CA3AF;}
+  .modal .btn-primary{display:block;text-align:center;}
+  .modal-note{font-size:0.74rem;color:#9CA3AF;margin-top:12px;}
+
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity 0.7s ease,transform 0.7s ease;}
+  .reveal.visible{opacity:1;transform:translateY(0);}
+
+  @media(max-width:960px){
+    nav{padding:14px 24px;}
+    .nav-links{display:none;}
+    .hero-content{padding:110px 24px 64px;}
+    .hero-stats{gap:28px;}
+    .section{padding:72px 24px;}
+    .paths-grid{grid-template-columns:1fr 1fr;}
+    .lifestyle-inner{grid-template-columns:1fr 1fr;padding:32px 24px;}
+    .products-grid,.aio-grid{grid-template-columns:1fr;}
+    .license-layout,.leads-layout,.week-layout,.training-layout,.opp-layout,.register-layout{grid-template-columns:1fr;gap:44px;}
+    .fr{grid-template-columns:1fr;}
+    .footer-inner{grid-template-columns:1fr;gap:28px;}
+    .footer-bottom{flex-direction:column;text-align:center;}
+    .scripture-band{padding:32px 24px;}
+    footer{padding:44px 24px 30px;}
+  }
+  @media(max-width:580px){
+    .paths-grid{grid-template-columns:1fr;}
+    .lifestyle-inner{grid-template-columns:1fr;}
+    .ec-cta{flex-direction:column;}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <div class="nav-logo">Legacy<span>Guard</span></div>
+  <div class="nav-links">
+    <a href="#who-this-is-for">Is This For Me?</a>
+    <a href="#what-we-sell">Products</a>
+    <a href="#get-licensed">Get Licensed</a>
+    <a href="#leads">Leads</a>
+    <a href="#training">Training</a>
+    <a href="#platform">Platform</a>
+    <a href="#opportunity">Income</a>
+    <a href="#register" class="nav-cta">Join Now</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge">100% Virtual · Work From Home · 34 Licensed States</div>
+    <h1>
+      <em>Your Income.</em><br>
+      <strong>Your Rules.</strong><br>
+      Your Legacy.
+    </h1>
+    <p class="hero-sub">
+      Work from home. Set your own hours. Earn what you desire. Whether you want extra income or a full career — Legacy Guard gives you the products, the leads, the technology, and the training to make it happen entirely on your terms. No commute. No ceiling.
+    </p>
+    <div class="hero-actions">
+      <a href="#register" class="btn-primary">Start Your Application</a>
+      <a href="#who-this-is-for" class="btn-outline">See If This Is For You</a>
+    </div>
+    <div class="hero-stats">
+      <div><div class="stat-num">34</div><div class="stat-label">Licensed States</div></div>
+      <div><div class="stat-num">10+</div><div class="stat-label">Top Carriers</div></div>
+      <div><div class="stat-num">38+</div><div class="stat-label">Years Experience</div></div>
+      <div><div class="stat-num">100%</div><div class="stat-label">Virtual / Remote</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-strip">
+  <div class="marquee-track">
+    <span>Work From Home</span><span>Mortgage Protection</span><span>Final Expense</span>
+    <span>No Cold Calling</span><span>Set Your Own Hours</span><span>Legacy Guard University</span>
+    <span>iAgentIQ Engine</span><span>ExamFX Partnership</span><span>No Travel Required</span>
+    <span>Agent Platform + SMS</span><span>Scale On Your Terms</span><span>Work From Home</span>
+    <span>Mortgage Protection</span><span>Final Expense</span><span>No Cold Calling</span>
+    <span>Set Your Own Hours</span><span>Legacy Guard University</span><span>iAgentIQ Engine</span>
+    <span>ExamFX Partnership</span><span>No Travel Required</span><span>Agent Platform + SMS</span>
+  </div>
+</div>
+
+<div class="gold-divider"></div>
+
+<!-- WHO IS THIS FOR -->
+<div class="paths-bg" id="who-this-is-for">
+  <div class="section">
+    <div class="reveal">
+      <div class="section-label">Is This For You?</div>
+      <h2 class="section-title">No Matter Where You Start,<br>We <em>Meet You There.</em></h2>
+      <p class="section-intro">You don't need a background in insurance. You need drive, a desire to help people, and the willingness to follow a proven system. Everything is done over the phone or virtually — no commute, no office, no ceiling on what you can earn.</p>
+    </div>
+    <div class="paths-grid reveal">
+      <div class="path-card">
+        <div class="path-num">01</div>
+        <div class="path-title">Stay-At-Home Parents</div>
+        <p class="path-body">Work around your family's schedule, not the other way around. Appointments happen in the evenings on your timeline. You're home, you're present, and you're building real income without sacrificing what matters most.</p>
+        <span class="path-tag-n">Perfect Fit</span>
+      </div>
+      <div class="path-card">
+        <div class="path-num">02</div>
+        <div class="path-title">Entrepreneurs</div>
+        <p class="path-body">You already think like a business owner — now build one. Legacy Guard gives you the infrastructure: products, leads, platform, and training. Bring the hustle, scale as large as you want, and build your own agent downline.</p>
+        <span class="path-tag-n">Build Your Agency</span>
+      </div>
+      <div class="path-card">
+        <div class="path-num">03</div>
+        <div class="path-title">Extra Income</div>
+        <p class="path-body">Keep your current job and add a few thousand per month on the side. Start by talking to your warm market — friends, family, neighbors, co-workers — then kick it into gear with purchased leads when you're ready.</p>
+        <span class="path-tag-n">Part-Time Welcome</span>
+      </div>
+      <div class="path-card">
+        <div class="path-num">04</div>
+        <div class="path-title">Career Change</div>
+        <p class="path-body">Tired of someone else putting a ceiling on your income? This is a full-time career with no cap. Follow the system, work the leads, stay consistent — and build income that grows every single year you stay in the business.</p>
+        <span class="path-tag-n">Full-Time Track</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- LIFESTYLE BAR -->
+<div class="lifestyle-bar">
+  <div class="lifestyle-inner">
+    <div class="lf-item">
+      <div class="lf-icon">🏠</div>
+      <div class="lf-title">100% Work From Home</div>
+      <p class="lf-desc">Everything is done over the phone or virtually. No commuting, no office dress code, no wasted hours in traffic.</p>
+    </div>
+    <div class="lf-item">
+      <div class="lf-icon">🕐</div>
+      <div class="lf-title">You Set Your Hours</div>
+      <p class="lf-desc">Most appointments happen in the evening. You decide when you work, how hard you push, and what you earn.</p>
+    </div>
+    <div class="lf-item">
+      <div class="lf-icon">📱</div>
+      <div class="lf-title">Phone &amp; Virtual Appointments</div>
+      <p class="lf-desc">Present over the phone or by video. No travel costs. No weather delays. Just you, your client, and the presentation.</p>
+    </div>
+    <div class="lf-item">
+      <div class="lf-icon">💸</div>
+      <div class="lf-title">Earn What You Desire</div>
+      <p class="lf-desc">There is no ceiling. Work five hours a week or fifty. The system scales with you however far you want to take it.</p>
+    </div>
+  </div>
+</div>
+
+<!-- WHAT WE SELL -->
+<div class="products-bg" id="what-we-sell">
+  <div class="section">
+    <div class="reveal">
+      <div class="section-label light">Products &amp; Markets</div>
+      <h2 class="section-title light">Two of the Most In-Demand<br>Markets in <em>Life Insurance.</em></h2>
+      <p class="section-intro light">We specialize in need-driven products with massive markets and recession-proof demand. Every new homeowner and every senior is a potential client — and we bring them directly to you.</p>
+    </div>
+    <div class="products-grid reveal">
+      <div class="product-card">
+        <div class="product-icon">🏠</div>
+        <h3>Mortgage Protection</h3>
+        <p>Every family that buys or refinances a home deserves to know it's protected. Mortgage protection covers the loan in the event of death, disability, or critical illness — with living benefits paid at first diagnosis. We mail directly to new homeowners. They respond. You call them.</p>
+        <div class="carrier-tags">
+          <span class="carrier-tag">Americo</span><span class="carrier-tag">American Amicable</span>
+          <span class="carrier-tag">Foresters</span><span class="carrier-tag">Corebridge</span>
+          <span class="carrier-tag">Royal Neighbors</span><span class="carrier-tag">CICA</span>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-icon">🛡️</div>
+        <h3>Final Expense</h3>
+        <p>The senior market never slows. Final expense coverage gives families peace of mind that burial, medical, and end-of-life expenses won't fall on their loved ones. Simplified and guaranteed issue options mean almost no one gets turned away — everyone qualifies for something.</p>
+        <div class="carrier-tags">
+          <span class="carrier-tag">Mutual of Omaha</span><span class="carrier-tag">Gerber Life</span>
+          <span class="carrier-tag">Aflac</span><span class="carrier-tag">Foresters</span>
+          <span class="carrier-tag">Americo</span><span class="carrier-tag">CICA</span>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-icon">⚖️</div>
+        <h3>Underwriting Waterfall</h3>
+        <p>Our proprietary underwriting logic — built into the iAgentIQ QuoteIt Engine — automatically routes clients to the best-fit carrier based on their health profile. You never lose a sale because one carrier declines. There is always a placement path.</p>
+        <div class="carrier-tags">
+          <span class="carrier-tag">Instant Multi-Carrier Quotes</span>
+          <span class="carrier-tag">Smart Health Match</span>
+          <span class="carrier-tag">Always A Placement</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- NOT LICENSED YET -->
+<div class="license-bg" id="get-licensed">
+  <div class="section">
+    <div class="reveal">
+      <div class="section-label">No License? No Problem.</div>
+      <h2 class="section-title">Not Licensed Yet?<br>We'll Help You <em>Get There.</em></h2>
+      <p class="section-intro">You don't need to already have your insurance license to get started with Legacy Guard. We've partnered with ExamFX — the nation's top-rated insurance exam prep provider — to help you get licensed fast and start writing business.</p>
+    </div>
+    <div class="license-layout reveal">
+      <div class="examfx-card">
+        <div class="examfx-header">
+          <div class="examfx-logo-box">ExamFX</div>
+          <div class="examfx-header-text">
+            <h3>Life &amp; Health Exam Prep</h3>
+            <p>Our recommended licensing partner · State-approved</p>
+          </div>
+        </div>
+        <div class="examfx-body">
+          <div class="examfx-stat-row">
+            <div class="examfx-stat"><div class="examfx-stat-num">94%</div><div class="examfx-stat-label">Pass Rate</div></div>
+            <div class="examfx-stat"><div class="examfx-stat-num">9.5M+</div><div class="examfx-stat-label">Learners</div></div>
+            <div class="examfx-stat"><div class="examfx-stat-num">4.6★</div><div class="examfx-stat-label">TrustPilot</div></div>
+          </div>
+          <div class="examfx-feat">State-approved Life &amp; Health licensing prep</div>
+          <div class="examfx-feat">Pass guarantee — retake coverage included</div>
+          <div class="examfx-feat">Study at your own pace, online, anytime</div>
+          <div class="examfx-feat">Practice exams that mirror your actual state test</div>
+          <div class="examfx-feat">Newsweek Top Online Learning Provider 2025</div>
+          <a href="https://www.examfx.com/insurance/life-health" target="_blank" class="examfx-cta">Get Started with ExamFX →</a>
+          <p class="examfx-note">Starting around $169.95 · Invest in yourself — it pays back on your very first sale.</p>
+        </div>
+      </div>
+      <div class="license-info">
+        <h3>Invest in Yourself.<br><em>Change Your Future.</em></h3>
+        <p>Getting your Life &amp; Health insurance license is the only upfront investment required to join Legacy Guard. There are no franchise fees, no office overhead, and no ongoing cost to get started. The only thing between you and your first commission check is that license.</p>
+        <p>ExamFX makes it straightforward. Study online at your pace, pass the state exam, and you're ready to go. Most people complete the prep course in two to four weeks.</p>
+        <p class="license-highlight">Once you're licensed, there is no cost for us to teach and train you. Zero overhead. It's 100% virtual — your only expense is the time you invest in building your future.</p>
+        <div class="lic-steps">
+          <div class="lic-step">
+            <div class="lic-num">1</div>
+            <div class="lic-txt"><strong>Enroll in ExamFX</strong> — choose your state and the Life &amp; Health package. Study online at your own pace.</div>
+          </div>
+          <div class="lic-step">
+            <div class="lic-num">2</div>
+            <div class="lic-txt"><strong>Pass your state exam</strong> — ExamFX's 94% pass rate and pass guarantee have you covered.</div>
+          </div>
+          <div class="lic-step">
+            <div class="lic-num">3</div>
+            <div class="lic-txt"><strong>Register with Legacy Guard</strong> — submit your application and complete carrier contracting through SureLC.</div>
+          </div>
+          <div class="lic-step">
+            <div class="lic-num">4</div>
+            <div class="lic-txt"><strong>Start writing business</strong> — your mentor, your leads, and the full Legacy Guard platform are waiting for you.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- LEADS -->
+<div id="leads">
+  <div class="section">
+    <div class="reveal">
+      <div class="section-label">Lead Generation</div>
+      <h2 class="section-title">You Will <em>Never</em> Run Out<br>of People to Talk To.</h2>
+      <p class="section-intro">The backbone of this business is leads — and we have them. We mail letters directly to people who just bought or refinanced a home. They fill out a response card and send it back. That's your lead. No cold calling. No begging friends to buy insurance. Just warm conversations with people who asked to hear from you.</p>
+    </div>
+    <div class="leads-layout">
+      <div class="lead-steps reveal">
+        <div class="lead-step">
+          <div class="lead-step-icon">👥</div>
+          <div>
+            <h4>Start With Your Warm Market</h4>
+            <p>Friends, neighbors, co-workers, family — your warm market is your launchpad. These aren't cold calls. These are genuine conversations with people who already trust you. We train you exactly how to approach them. Most new agents write their first policy within two weeks.</p>
+          </div>
+        </div>
+        <div class="lead-step">
+          <div class="lead-step-icon">📬</div>
+          <div>
+            <h4>Direct Mail Response Leads</h4>
+            <p>We mail letters directly to people who have just purchased a home or refinanced. They fill out the information request and mail it back. We distribute those leads to you. They raised their hand — they want to hear what you have to offer.</p>
+          </div>
+        </div>
+        <div class="lead-step">
+          <div class="lead-step-icon">🔥</div>
+          <div>
+            <h4>Fresh &amp; Aged Purchased Leads</h4>
+            <p>Through our lead platform you can purchase real-time and aged leads — people who expressed interest digitally. Browse by geography, lead type, and source. New to the business and watching your budget? Aged leads give you high call volume at a lower cost per lead.</p>
+          </div>
+        </div>
+        <div class="lead-step">
+          <div class="lead-step-icon">📈</div>
+          <div>
+            <h4>Referral Pipeline — The Compounding Effect</h4>
+            <p>Happy clients refer. Our agent platform nurtures relationships and generates referrals automatically. As your book of business grows, so does your referral stream — until your phone rings without spending a dime on leads.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <div class="lpc">
+          <div class="lpc-head">Legacy Guard Lead Platform</div>
+          <div class="lpc-stats">
+            <div class="lpc-s"><div class="lpc-s-num">Real</div><div class="lpc-s-lab">Time Leads</div></div>
+            <div class="lpc-s"><div class="lpc-s-num">DM</div><div class="lpc-s-lab">Mail Leads</div></div>
+            <div class="lpc-s"><div class="lpc-s-num">Aged</div><div class="lpc-s-lab">Lead Deals</div></div>
+          </div>
+          <div class="lpc-feat">Browse leads by geography, type &amp; source</div>
+          <div class="lpc-feat">Search with interactive heat map by zip code</div>
+          <div class="lpc-feat">Realtime campaigns or on-demand purchases</div>
+          <div class="lpc-feat">Customizable direct mail campaigns</div>
+          <div class="lpc-feat">Leads auto-flow into your agent dashboard</div>
+          <div class="lpc-feat">Manage from lead to sold in one platform</div>
+          <div class="lpc-feat">No minimums. No contracts. Buy when you're ready.</div>
+          <div class="lpc-note">Lead platform access is included with your Legacy Guard credentials. Purchase leads at your own pace — your call volume, your budget, your timeline.</div>
+        </div>
+        <div style="background:var(--navy);border-top:2px solid var(--gold);border-radius:0 0 4px 4px;padding:22px 26px;margin-top:2px;">
+          <p style="font-family:'Cormorant Garamond',serif;font-size:1.18rem;font-style:italic;color:var(--white);line-height:1.55;">"You will never go without an opportunity to talk to someone. The only limit is how hard you want to work."</p>
+          <p style="font-size:0.72rem;color:var(--gold);margin-top:8px;letter-spacing:0.1em;text-transform:uppercase;">— Legacy Guard Founding Philosophy</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- WEEK IN THE LIFE + EARNINGS -->
+<div class="week-bg" id="earnings">
+  <div class="section">
+    <div class="reveal">
+      <div class="section-label light">Show Me the Money</div>
+      <h2 class="section-title light">A Typical Week for a<br><em>New Agent.</em></h2>
+      <p class="section-intro light">Here is exactly what a new Mortgage Protection Specialist's week looks like — and what it pays. This isn't a fantasy projection. This is what agents who follow the system actually do. Entirely from home.</p>
+    </div>
+    <div class="week-layout reveal">
+      <div>
+        <div class="week-sched">
+          <div class="week-day">
+            <div class="wd-name">Monday Eve</div>
+            <div class="wd-desc">Call your leads using our proven appointment-setting script. Set appointments for the week. Typically 10–20 leads come in each week.</div>
+            <span class="wd-tag tag-a">Call &amp; Set</span>
+          </div>
+          <div class="week-day">
+            <div class="wd-name">Tuesday</div>
+            <div class="wd-desc">3–4 virtual or phone appointments in the late afternoon and evening. Present, answer questions, enroll clients.</div>
+            <span class="wd-tag tag-b">Appointments</span>
+          </div>
+          <div class="week-day">
+            <div class="wd-name">Wednesday</div>
+            <div class="wd-desc">3–4 more appointments. Submit new business from Tuesday's enrollments. Commissions begin processing.</div>
+            <span class="wd-tag tag-b">Appointments</span>
+          </div>
+          <div class="week-day">
+            <div class="wd-name">Thursday</div>
+            <div class="wd-desc">Remaining appointments. Follow up on any pending cases. Your week is almost done.</div>
+            <span class="wd-tag tag-b">Appointments</span>
+          </div>
+          <div class="week-day">
+            <div class="wd-name">Fri – Sun</div>
+            <div class="wd-desc">Family time. Personal pursuits. Optional Saturday appointments if you want to accelerate. Your schedule — your call.</div>
+            <span class="wd-tag tag-c">Your Time</span>
+          </div>
+        </div>
+        <div class="week-callout">
+          <p>Most appointments are <strong>late afternoon and early evening</strong> — so you have plenty of time with your family, pursue other interests, and <strong>still make great money.</strong> No office. No commute. No boss to report to. Just you, your phone, and your clients.</p>
+        </div>
+      </div>
+
+      <div class="ec">
+        <div class="ec-head">
+          <h3>New Agent Weekly Earnings Example</h3>
+          <p>A typical production week following the Legacy Guard system</p>
+        </div>
+        <div class="ec-body">
+          <div class="ec-row"><span class="ec-label">Leads received this week</span><span class="ec-value">15 leads</span></div>
+          <div class="ec-row"><span class="ec-label">Appointments set (from 15 leads)</span><span class="ec-value">10 appointments</span></div>
+          <div class="ec-row"><span class="ec-label">Clients enrolled (minimum expected)</span><span class="ec-value">5 clients</span></div>
+          <div class="ec-row"><span class="ec-label">Average monthly premium per client</span><span class="ec-value">$80 / month</span></div>
+          <div class="ec-row"><span class="ec-label">Annualized premium (5 clients × $960)</span><span class="ec-value gold">$4,800 AP</span></div>
+          <div class="ec-row"><span class="ec-label">First year commission rate</span><span class="ec-value">60%</span></div>
+          <div class="ec-row"><span class="ec-label">First year commission earned</span><span class="ec-value gold">$2,880</span></div>
+          <div class="ec-row"><span class="ec-label">Company advance rate</span><span class="ec-value">75%</span></div>
+        </div>
+        <div class="ec-total">
+          <div>
+            <div class="ec-total-label">Deposited Into Your Account</div>
+            <div class="ec-total-sub">For one week of work — from home</div>
+          </div>
+          <div class="ec-big">$2,160</div>
+        </div>
+        <div class="ec-cta">
+          <p>Would <strong>$2,160 per week</strong> change your life? Help pay off debt? Get out of a job you're not happy in? <strong>Whatever your reason — this opportunity can help you achieve it.</strong></p>
+          <a href="#register" class="btn-primary" style="white-space:nowrap;font-size:0.82rem;padding:14px 24px;">Apply Now</a>
+        </div>
+        <p class="ec-dis">Example illustration only. Individual results vary. Commission rates and advance percentages are subject to carrier and agency agreements. Not a guarantee of earnings.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TRAINING / LGU -->
+<div class="training-bg" id="training">
+  <div class="section">
+    <div class="reveal">
+      <div class="section-label">Training &amp; Mentorship</div>
+      <h2 class="section-title">We Leave Nothing<br>to <em>Chance.</em></h2>
+      <p class="section-intro">Every new agent at Legacy Guard is assigned a personal mentor, plugged into our proven sales system, and given 24/7 access to Legacy Guard University — a full video training library built around what works in the field today. You are never out here alone.</p>
+    </div>
+    <div class="training-layout reveal">
+      <div class="lgu-card">
+        <div class="lgu-head">
+          <div class="lgu-tag">Legacy Guard</div>
+          <div class="lgu-title">Legacy Guard<br>University</div>
+          <div class="lgu-sub">Your 24/7 Online Training Resource</div>
+        </div>
+        <div class="lgu-body">
+          <div class="lgu-feat">
+            <div class="lgu-fi">🎬</div>
+            <div><div class="lgu-ft">How-To Video Library</div><div class="lgu-fd">Learn from the very best in the insurance industry — step-by-step videos covering every part of the sales process from introduction to close.</div></div>
+          </div>
+          <div class="lgu-feat">
+            <div class="lgu-fi">📞</div>
+            <div><div class="lgu-ft">Proven Appointment-Setting Scripts</div><div class="lgu-fd">Our call scripts and mortgage protection presentation have been tested and refined over years in the field. Follow them and results follow.</div></div>
+          </div>
+          <div class="lgu-feat">
+            <div class="lgu-fi">🛡️</div>
+            <div><div class="lgu-ft">Product &amp; Carrier Training</div><div class="lgu-fd">Understand what you're selling at a level that builds real client trust. Carrier-specific training on benefits, underwriting, and positioning.</div></div>
+          </div>
+          <div class="lgu-feat">
+            <div class="lgu-fi">🔄</div>
+            <div><div class="lgu-ft">Objection Handling Modules</div><div class="lgu-fd">Every objection you'll ever face has a proven response. We prepare you for every scenario before you're ever in front of a client.</div></div>
+          </div>
+        </div>
+        <div class="lgu-avail">Available 24 hours a day, 365 days a year — train anywhere, anytime, at your pace.</div>
+      </div>
+
+      <div class="tp-list">
+        <div class="tp-item">
+          <div class="tp-icon">👨‍💼</div>
+          <div>
+            <h4>Personal Mentor &amp; Manager</h4>
+            <p>Every Legacy Guard agent is assigned a manager who will help you navigate the training, answer questions as they arise, and be available to support you as you build your book of business. You have a real person in your corner.</p>
+          </div>
+        </div>
+        <div class="tp-item">
+          <div class="tp-icon">🎯</div>
+          <div>
+            <h4>A Proven Presentation System</h4>
+            <p>We have a proven Mortgage Protection presentation and sales system that equips you to effectively present our product and help homeowners protect their family. It works because it was built in the field — not in a boardroom.</p>
+          </div>
+        </div>
+        <div class="tp-item">
+          <div class="tp-icon">💰</div>
+          <div>
+            <h4>Zero Cost to Train</h4>
+            <p>There is no cost for us to teach and train you. The only investment is getting your license. After that — your mentor, Legacy Guard University, all scripts and training materials — completely free to you as a Legacy Guard agent.</p>
+          </div>
+        </div>
+        <div class="tp-item">
+          <div class="tp-icon">🤝</div>
+          <div>
+            <h4>We Only Want the Right Fit</h4>
+            <p>I'm looking for passionate individuals who are serious about life and serious about providing for their family. If you love what you do and want to build something real — I want to help you enjoy the fruits of that labor. Many blessings.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PLATFORM -->
+<div class="aio-bg" id="platform">
+  <div class="section">
+    <div class="reveal">
+      <div class="section-label">Exclusive Technology</div>
+      <div class="aio-big">Your <span class="acc">All-In-One</span><br>Platform That<br>Makes It Easy.</div>
+      <p class="section-intro">Legacy Guard agents get exclusive access to iAgentIQ — the only platform built specifically for independent mortgage protection and final expense agents. Quote, manage clients, send texts, run your pipeline, and track your production — all from one login, all from home.</p>
+    </div>
+    <div class="aio-grid reveal">
+      <div class="aio-card feat">
+        <div class="feat-badge">★ Core Engine</div>
+        <div class="aio-icon">⚡</div>
+        <h3>iAgentIQ QuoteIt Engine</h3>
+        <p>Proprietary multi-carrier quoting with underwriting waterfall logic — available at iagentiq.com and quoteitengine.com. Quote all carriers at once and always find a placement for your client.</p>
+        <div class="aio-feats">
+          <div class="aif l">Multi-carrier instant quoting</div>
+          <div class="aif l">Underwriting waterfall logic</div>
+          <div class="aif l">Side-by-side carrier comparison</div>
+          <div class="aif l">eApp integration for fast submission</div>
+        </div>
+      </div>
+      <div class="aio-card">
+        <div class="aio-icon">💬</div>
+        <h3>Agent Platform with Two-Way SMS</h3>
+        <p>Full-featured agent platform with two-way text messaging, automated follow-up sequences, pipeline management, and appointment scheduling — all connected to your lead flow.</p>
+        <div class="aio-feats">
+          <div class="aif d">Two-way SMS from your number</div>
+          <div class="aif d">Automated follow-up sequences</div>
+          <div class="aif d">Lead-to-policy pipeline</div>
+          <div class="aif d">Calendar &amp; booking integration</div>
+        </div>
+      </div>
+      <div class="aio-card">
+        <div class="aio-icon">🌐</div>
+        <h3>Your Personal Website</h3>
+        <p>Every Legacy Guard agent receives a personalized website modeled after quoteit.insure — with their own information, branded sales funnels, and lead capture forms set up and ready to go.</p>
+        <div class="aio-feats">
+          <div class="aif d">Personalized agent website</div>
+          <div class="aif d">Branded sales funnels</div>
+          <div class="aif d">Lead capture &amp; auto-routing</div>
+          <div class="aif d">Done-for-you agent setup</div>
+        </div>
+      </div>
+      <div class="aio-card">
+        <div class="aio-icon">🎓</div>
+        <h3>Legacy Guard University</h3>
+        <p>24/7 access to the full video training library — warm market scripts, call flows, product training, objection handling, and the complete mortgage protection presentation. Train anytime, anywhere.</p>
+        <div class="aio-feats">
+          <div class="aif d">Complete how-to video library</div>
+          <div class="aif d">Proven appointment-setting scripts</div>
+          <div class="aif d">Product &amp; carrier training</div>
+          <div class="aif d">Available any time, any device</div>
+        </div>
+      </div>
+      <div class="aio-card">
+        <div class="aio-icon">📊</div>
+        <h3>Policy Pipeline Tracker</h3>
+        <p>A five-panel pipeline system takes every case from submitted to issued — with lapse prevention alerts, commission tracking, and a saved book nurture system built in.</p>
+        <div class="aio-feats">
+          <div class="aif d">Pending → Approved → Active Book</div>
+          <div class="aif d">Lapse prevention &amp; save alerts</div>
+          <div class="aif d">Commission tracking dashboard</div>
+          <div class="aif d">Production reporting</div>
+        </div>
+      </div>
+      <div class="aio-card">
+        <div class="aio-icon">🔐</div>
+        <h3>Exclusive Agent Access</h3>
+        <p>This platform is not available to the public or for sale anywhere else. Legacy Guard agents are the only independent agents who carry these tools — your competitive edge is fully protected.</p>
+        <div class="aio-feats">
+          <div class="aif d">Agent-only white-label access</div>
+          <div class="aif d">Single sign-on dashboard</div>
+          <div class="aif d">Secure, encrypted portal</div>
+          <div class="aif d">Continuous platform updates</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- OPPORTUNITY -->
+<div class="opp-bg" id="opportunity">
+  <div class="section">
+    <div class="reveal">
+      <div class="section-label light">Income Potential</div>
+      <h2 class="section-title light">Earn As Much As<br>You Want by <em>Scaling.</em></h2>
+      <p class="section-intro light">There is no ceiling. You decide how much time you invest and how big you want to build. Whether you want part-time income or a multi-agent agency — Legacy Guard has a track for you.</p>
+    </div>
+    <div class="opp-layout">
+      <div class="income-tiers reveal">
+        <div class="income-tier">
+          <div><div class="tier-level">Part-Time · Warm Market Start</div><div class="tier-name">Just Getting Started</div></div>
+          <div><div class="tier-income">$1K–$3K</div><div class="tier-income-label">per month</div></div>
+        </div>
+        <div class="income-tier">
+          <div><div class="tier-level">Growing · Adding Purchased Leads</div><div class="tier-name">Building Momentum</div></div>
+          <div><div class="tier-income">$4K–$8K</div><div class="tier-income-label">per month</div></div>
+        </div>
+        <div class="income-tier">
+          <div><div class="tier-level">Full-Time</div><div class="tier-name">Producing Agent</div></div>
+          <div><div class="tier-income">$8K–$15K</div><div class="tier-income-label">per month</div></div>
+        </div>
+        <div class="income-tier">
+          <div><div class="tier-level">Advanced</div><div class="tier-name">Top Producer</div></div>
+          <div><div class="tier-income">$20K–$30K</div><div class="tier-income-label">per month</div></div>
+        </div>
+        <div class="income-tier">
+          <div><div class="tier-level">Leadership</div><div class="tier-name">Agency Builder</div></div>
+          <div><div class="tier-income">$50K+</div><div class="tier-income-label">per month</div></div>
+        </div>
+        <p class="income-disclaimer">Income figures are illustrative. Results depend on agent activity, lead investment, market conditions, and individual performance. Not a guarantee of earnings.</p>
+      </div>
+      <div class="benefits-list reveal">
+        <div class="benefit-item">
+          <div class="benefit-icon">🏠</div>
+          <div><h4>100% Virtual — Work From Home</h4><p>Everything is done by phone or video. No commuting, no travel costs, no dress code. Design your workday around your life — not the other way around.</p></div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">📬</div>
+          <div><h4>Always Have Someone to Call</h4><p>From your warm market on day one to purchasing leads as you grow — you will never run out of opportunities. The system keeps your calendar full.</p></div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">💰</div>
+          <div><h4>Competitive First-Dollar Commissions</h4><p>Direct carrier contracts at competitive street-level rates with 75% advance. You keep what you earn — and your level advances as your production grows.</p></div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">🔄</div>
+          <div><h4>Renewals &amp; Residual Income</h4><p>Every policy you write pays renewal commissions year after year. Your book of business becomes a growing passive income stream that works while you sleep.</p></div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">📈</div>
+          <div><h4>Build Your Own Agency</h4><p>Recruit and develop agents under you — earning overrides on every policy in your downline. This is where real, lasting wealth is built in this business.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SCRIPTURE -->
+<div class="scripture-band">
+  <div class="scripture-text">"But seek first His kingdom and His righteousness, and all these things will be provided to you."</div>
+  <div class="scripture-ref">Matthew 6:33 &nbsp;·&nbsp; The Foundation of Legacy Guard</div>
+</div>
+
+<!-- REGISTER -->
+<div class="register-bg" id="register">
+  <div class="section">
+    <div class="reveal">
+      <div class="section-label">Get Started Today</div>
+      <h2 class="section-title">Ready to Talk?<br>Let's <em>Connect.</em></h2>
+      <p class="section-intro">Fill out your information and set up a time for us to visit. If it's a good fit, we'll help you get started and reach whatever financial goal you're shooting for. I only want to partner with passionate individuals who are serious — and if that's you, I want to hear from you.</p>
+    </div>
+    <div class="register-layout reveal">
+      <div class="reg-form">
+        <h3>Step 1: Register for Training</h3>
+        <p>Create your account to access onboarding, Legacy Guard University, platform walkthroughs, and your iAgentIQ credentials. We'll follow up within 1 business day to set up your call.</p>
+        <form id="agentForm"
+              action="https://formspree.io/f/xaqpwqbv"
+              method="POST">
+          <!-- Formspree: reply-to agent's email -->
+          <input type="hidden" name="_replyto" id="hidden_email" value="">
+          <!-- Formspree: custom subject line -->
+          <input type="hidden" name="_subject" value="New Legacy Guard Agent Inquiry">
+          <input type="hidden" name="_next" value="https://legacyguard.insure/?submitted=true">
+
+          <div class="fr">
+            <div class="fg"><label for="firstName">First Name</label><input type="text" id="firstName" name="first_name" placeholder="John" required></div>
+            <div class="fg"><label for="lastName">Last Name</label><input type="text" id="lastName" name="last_name" placeholder="Smith" required></div>
+          </div>
+          <div class="fg"><label for="email">Email Address</label><input type="email" id="email" name="email" placeholder="john@example.com" required oninput="document.getElementById('hidden_email').value=this.value"></div>
+          <div class="fg"><label for="phone">Mobile Phone</label><input type="tel" id="phone" name="phone" placeholder="(601) 555-0100" required></div>
+          <div class="fr">
+            <div class="fg">
+              <label for="state">Home State</label>
+              <select id="state" name="home_state" required>
+                <option value="">Select State</option>
+                <option>Alabama</option><option>Arizona</option><option>Arkansas</option>
+                <option>Florida</option><option>Georgia</option><option>Illinois</option>
+                <option>Indiana</option><option>Kentucky</option><option>Louisiana</option>
+                <option>Michigan</option><option>Mississippi</option><option>Missouri</option>
+                <option>North Carolina</option><option>Ohio</option><option>Oklahoma</option>
+                <option>Pennsylvania</option><option>South Carolina</option><option>Tennessee</option>
+                <option>Texas</option><option>Virginia</option><option>Other</option>
+              </select>
+            </div>
+            <div class="fg">
+              <label for="licensed">Licensed?</label>
+              <select id="licensed" name="licensed" required>
+                <option value="">Select...</option>
+                <option>Yes — Licensed Agent</option>
+                <option>No — Need to Get Licensed</option>
+                <option>In Process</option>
+              </select>
+            </div>
+          </div>
+          <div class="fg">
+            <label for="describes">What Best Describes You?</label>
+            <select id="describes" name="agent_type" required>
+              <option value="">Select...</option>
+              <option>Stay-At-Home Parent — Flexible Income</option>
+              <option>Entrepreneur — Want to Build My Own Agency</option>
+              <option>Looking for Extra Income (Part-Time)</option>
+              <option>Looking for a Career Change (Full-Time)</option>
+              <option>Experienced Agent — Want to Scale</option>
+              <option>Just Exploring for Now</option>
+            </select>
+          </div>
+          <button type="submit" class="fsub">Submit My Information &amp; Request a Call →</button>
+          <p class="fnote">By submitting, you agree to be contacted by a Legacy Guard representative. We respect your privacy. See our <a href="privacy.html" style="color:var(--gold);">Privacy Policy</a>.</p>
+        </form>
+      </div>
+
+      <div class="contract-panel">
+        <div class="contract-box">
+          <h3>Step 2: Carrier Contracting</h3>
+          <p>Once you're licensed and ready, complete your carrier contracting through SureLC — our secure online contracting portal. This connects you directly to our carrier partners so you can begin writing business. Legacy Guard will be pre-selected as your agency.</p>
+          <p style="margin-bottom:0;">Have your NPN, state license info, and E&amp;O certificate handy. Takes about 15–20 minutes.</p>
+          <br>
+          <a href="https://accounts.surancebay.com/oauth/authorize?redirect_uri=https:%2F%2Fsurelc.surancebay.com%2Fproducer%2Foauth%3FreturnUrl%3D%252Fprofile%252Fcontact-info%253FgaId%253D596%2526gaId%253D596%2526branch%253DLegacy%252520Guard%2526branchVisible%253Dtrue%2526branchEditable%253Dfalse%2526branchRequired%253Dtrue%2526dba%253DB%2526autoAdd%253Dfalse%2526bcc%253Dcontracts%2540seniorselectins.com%2526requestMethod%253DGET&gaId=596&client_id=surecrmweb&response_type=code" target="_blank" class="contract-btn">
+            📋 Begin SureLC Contracting
+          </a>
+        </div>
+
+        <div class="steps-box">
+          <h4>Your Path from Zero to Writing Business</h4>
+          <div class="s-item">
+            <div class="s-num">1</div>
+            <div class="s-txt"><strong>Not licensed yet?</strong> Enroll in ExamFX and get your Life &amp; Health license. 94% pass rate. Study at your own pace.</div>
+          </div>
+          <div class="s-item">
+            <div class="s-num">2</div>
+            <div class="s-txt"><strong>Register above</strong> — fill out your agent profile and request a call with our team.</div>
+          </div>
+          <div class="s-item">
+            <div class="s-num">3</div>
+            <div class="s-txt"><strong>Complete SureLC contracting</strong> — get officially appointed with our carriers in about 20 minutes.</div>
+          </div>
+          <div class="s-item">
+            <div class="s-num">4</div>
+            <div class="s-txt"><strong>Onboarding call with your mentor</strong> — walk through the platform, your first scripts, and your warm market game plan.</div>
+          </div>
+          <div class="s-item">
+            <div class="s-num">5</div>
+            <div class="s-txt"><strong>Access iAgentIQ + Legacy Guard University</strong> — exclusive login, lead platform, and all training materials ready to go.</div>
+          </div>
+          <div class="s-item">
+            <div class="s-num">6</div>
+            <div class="s-txt"><strong>Write your first policy</strong> — your warm market is waiting. Most new agents close their first sale within two weeks.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="f-logo">Legacy<span>Guard</span></div>
+      <div class="f-tagline">Protecting Families. Building Legacies. Empowering Independent Agents Across America.</div>
+      <div class="f-lic">Legacy Guard, Inc. dba QuoteIt.insure<br>NPN: 87604 · Licensed in 34 States · Madison, MS</div>
+    </div>
+    <div class="f-col">
+      <h5>Quick Links</h5>
+      <a href="#who-this-is-for">Is This For Me?</a>
+      <a href="#what-we-sell">What We Sell</a>
+      <a href="#get-licensed">Get Licensed</a>
+      <a href="#leads">Lead Generation</a>
+      <a href="#earnings">Earnings Example</a>
+      <a href="#training">Training &amp; LGU</a>
+      <a href="#platform">The Platform</a>
+      <a href="#opportunity">Income Potential</a>
+      <a href="#register">Join Now</a>
+    </div>
+    <div class="f-col">
+      <h5>Our Properties</h5>
+      <a href="https://quoteit.insure" target="_blank">QuoteIt.insure</a>
+      <a href="https://iagentiq.com" target="_blank">iAgentIQ.com</a>
+      <a href="https://quoteitengine.com" target="_blank">QuoteItEngine.com</a>
+      <a href="https://www.examfx.com/insurance/life-health" target="_blank">Get Licensed — ExamFX</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="f-copy">© 2025 Legacy Guard, Inc. All rights reserved. This site is intended for licensed insurance professionals and those exploring a career in insurance. Not a solicitation to the general public for insurance products.</div>
+    <div style="font-size:0.72rem;color:rgba(255,255,255,0.22);">Matthew 6:33</div>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="successModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div style="font-size:3rem;margin-bottom:14px;">🎉</div>
+    <h3>Welcome to Legacy Guard!</h3>
+    <p>Your information has been received. A member of our team will reach out within 1 business day to set up a time to connect and answer your questions.<br><br>If you're ready, go ahead and complete your SureLC carrier contracting to get a head start.</p>
+    <a href="https://accounts.surancebay.com/oauth/authorize?redirect_uri=https:%2F%2Fsurelc.surancebay.com%2Fproducer%2Foauth%3FreturnUrl%3D%252Fprofile%252Fcontact-info%253FgaId%253D596%2526gaId%253D596%2526branch%253DLegacy%252520Guard%2526branchVisible%253Dtrue%2526branchEditable%253Dfalse%2526branchRequired%253Dtrue%2526dba%253DB%2526autoAdd%253Dfalse%2526bcc%253Dcontracts%2540seniorselectins.com%2526requestMethod%253DGET&gaId=596&client_id=surecrmweb&response_type=code" target="_blank" class="btn-primary">Complete SureLC Contracting →</a>
+    <p class="modal-note">Questions? Call or text (601) 706-3907</p>
+  </div>
+</div>
+
+<script>
+  // Scroll reveal
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 70);
+        obs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.07 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+  // Nav border on scroll
+  window.addEventListener('scroll', () => {
+    document.getElementById('mainNav').style.borderBottomColor = window.scrollY > 60 ? 'rgba(200,146,42,0.45)' : 'rgba(200,146,42,0.25)';
+  });
+
+  // Formspree AJAX submission
+  const agentForm = document.getElementById('agentForm');
+  if (agentForm) {
+    agentForm.addEventListener('submit', async function(e) {
+      e.preventDefault();
+      const btn = agentForm.querySelector('.fsub');
+      btn.textContent = 'Sending...';
+      btn.disabled = true;
+
+      const data = new FormData(agentForm);
+      try {
+        const res = await fetch(agentForm.action, {
+          method: 'POST',
+          body: data,
+          headers: { 'Accept': 'application/json' }
+        });
+        if (res.ok) {
+          agentForm.reset();
+          document.getElementById('successModal').classList.add('open');
+        } else {
+          btn.textContent = 'Something went wrong — please try again';
+          btn.disabled = false;
+        }
+      } catch(err) {
+        btn.textContent = 'Network error — please try again';
+        btn.disabled = false;
+      }
+    });
+  }
+
+  // Show success toast if redirected back with ?submitted=true
+  if (window.location.search.includes('submitted=true')) {
+    document.getElementById('successModal').classList.add('open');
+    history.replaceState({}, '', window.location.pathname);
+  }
+
+  // Modal close
+  function closeModal() { document.getElementById('successModal').classList.remove('open'); }
+  document.getElementById('successModal').addEventListener('click', e => { if (e.target.id === 'successModal') closeModal(); });
+</script>
+</body>
+</html>
